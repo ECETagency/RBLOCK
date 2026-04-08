@@ -1,0 +1,12 @@
+{
+  "name": "Rblock 21",
+  "short_name": "Rblock 21",
+  "description": "Streetwear no Madonas, Latvija",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#030303",
+  "background_color": "#030303",
+  "display": "standalone"
+}
